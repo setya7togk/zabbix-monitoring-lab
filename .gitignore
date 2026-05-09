@@ -1,0 +1,30 @@
+# Credentials — never commit real passwords
+*.env
+.env.*
+secrets/
+*_password*
+*_secret*
+
+# Zabbix config with actual passwords
+configs/zabbix/web/zabbix.conf.php
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Temp files
+*.tmp
+*.bak
+
+# Docker override (local overrides only)
+docker-compose.override.yml
